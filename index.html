@@ -10,26 +10,28 @@
   <script src="app.js" defer></script>
 </head>
 <body>
+  <svg class="page-waves" viewBox="0 0 1440 280" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+    <defs><path id="wave-line" d="M-100 177C111 42 275 282 515 169S784-1 996 85 1274 209 1540 1"/></defs>
+    <g fill="none" stroke="currentColor" stroke-width="1">
+      <use href="#wave-line"/><use href="#wave-line" y="9"/><use href="#wave-line" y="18"/><use href="#wave-line" y="27"/><use href="#wave-line" y="36"/><use href="#wave-line" y="45"/><use href="#wave-line" y="54"/><use href="#wave-line" y="63"/><use href="#wave-line" y="72"/>
+    </g>
+  </svg>
   <header class="masthead">
     <div class="frame mast-inner">
-      <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#d7e0ff"/><path d="M7 17h7v7h8V12h7" fill="none" stroke="#222d61" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="12" r="2.6" fill="#222d61"/></svg><span>До оплаты</span></div>
+      <div class="brand">До оплаты<span aria-hidden="true">.</span></div>
       <div class="header-end"><span class="demo-tag">Учебное демо</span><button type="button" id="reset" class="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 1 2.34 5.66M4 6v6h6"/></svg>Сбросить демо</button></div>
     </div>
   </header>
   <main class="frame workspace">
-    <section class="outlook" aria-label="Итог и сценарий">
-      <div class="verdict" id="verdict" aria-live="polite" aria-atomic="true">
-        <p class="question">Когда впервые не хватит денег?</p>
+      <section class="verdict" id="verdict" aria-live="polite" aria-atomic="true" aria-label="Итог прогноза">
         <div class="answer"><h1 id="headline"></h1><span id="hero-amount" class="hero-amount" hidden></span></div>
         <p id="explanation" class="explanation"></p>
-      </div>
-      <div class="scenario">
+      </section>
+      <section class="scenario" aria-label="Сценарий задержки">
         <label for="payment">Поступление для сценария</label>
         <select id="payment"></select>
         <div class="scenario-action"><button type="button" id="delay" class="primary">Задержать на 7 дней</button><span id="date-change" aria-live="polite"></span></div>
-      </div>
-    </section>
-    <div class="workgrid">
+      </section>
       <section class="forecast" aria-labelledby="forecast-title">
         <div class="section-head">
           <h2 id="forecast-title">Остаток по дням</h2>
@@ -57,7 +59,6 @@
           <div class="add-actions"><button type="button" id="add-income">+ Поступление</button><button type="button" id="add-expense">+ Расход</button></div>
         </form>
       </section>
-    </div>
     <footer>Все данные вымышлены. Это учебный калькулятор.</footer>
     <noscript>Для расчёта нужен JavaScript.</noscript>
   </main>
