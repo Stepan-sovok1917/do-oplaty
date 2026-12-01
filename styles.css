@@ -112,6 +112,8 @@ footer { grid-area: footer; color: var(--muted); font-size: 12px; }
   .forecast, .editor, .scenario { padding: 13px 12px; }
   .scenario-action { display: grid; gap: 5px; }
   #chart { height: 210px; }
+  .comparison { grid-template-rows: auto auto auto; }
+  .comparison div { grid-row: span 3; grid-template-rows: subgrid; }
   .comparison span { align-items: start; gap: 5px; }
   .comparison .key { margin-top: 8px; width: 12px; flex-basis: 12px; }
 }
